@@ -21,12 +21,12 @@ Summary:	A security tool which provides authentication for applications
 Name:		pam
 Epoch:		1
 Version:	1.7.4
-Release:	1
+Release:	2
 # The library is BSD licensed with option to relicense as GPLv2+ - this option is redundant
 # as the BSD license allows that anyway. pam_timestamp and pam_loginuid modules are GPLv2+,
 License:	BSD and GPLv2+
 Group:		System/Libraries
-Url:		https://linux-pam.org/
+Url:		https://github.com/linux-pam/linux-pam
 Source0:	https://github.com/linux-pam/linux-pam/releases/download/v%{version}/Linux-PAM-%{version}.tar.xz
 # https://releases.pagure.org/pam-redhat/
 Source2:	https://releases.pagure.org/pam-redhat/pam-redhat-%{pam_redhat_version}.tar.xz
